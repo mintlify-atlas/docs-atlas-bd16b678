@@ -1,0 +1,97 @@
+{
+  "projectType": "saas",
+  "projectName": "Luxessence",
+  "projectDescription": "Luxury e-commerce platform for perfumes and personal care products with full admin management.",
+  "theme": "almond",
+  "primaryColor": "#f4e6d6",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Platform Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/catalog",
+              "features/shopping-cart",
+              "features/orders",
+              "features/user-accounts"
+            ]
+          },
+          {
+            "group": "Admin Dashboard",
+            "pages": [
+              "admin/overview",
+              "admin/order-management",
+              "admin/inventory",
+              "admin/customer-management",
+              "admin/sales-history",
+              "admin/promotions",
+              "admin/site-settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture",
+              "development/database-schema",
+              "development/authentication"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "development/components/layout",
+              "development/components/ui",
+              "development/components/admin"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "development/deployment",
+              "development/environment-variables",
+              "development/security"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Product catalog with categories and search",
+    "Shopping cart and order management",
+    "User authentication and profiles",
+    "Admin dashboard with analytics",
+    "Inventory and stock management",
+    "Customer relationship management",
+    "Sales history and reporting",
+    "Promotions and featured products",
+    "Responsive design with animations"
+  ],
+  "publicApiSurface": [
+    "CartContext - Shopping cart state management",
+    "ToastContext - Notification system",
+    "UpdateContext - PWA update management",
+    "supabase - Supabase client instance",
+    "Products API - Product CRUD operations",
+    "Orders API - Order management",
+    "Customers API - Customer data management",
+    "Sales API - Sales tracking and reporting"
+  ]
+}
